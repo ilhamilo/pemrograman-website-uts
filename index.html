@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Brew & Co. — Premium Coffee Experience</title>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <!-- File CSS Eksternal -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">Brew & Co.</div>
+    <nav>
+      <ul>
+        <li><a href="#home">Beranda</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#about">Tentang</a></li>
+        <li><a href="#contact">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h1>Selamat Datang di Brew & Co. </h1>
+      <p>Nikmati pengalaman kopi terbaik dengan Brew & Co.</p>
+      <a href="#menu" class="btn">Jelajahi Menu</a>
+    </div>
+  </section>
+
+  <!-- Menu -->
+  <section id="menu" class="section">
+    <div class="container text-center">
+      <h2 class="section-title">Menu Andalan</h2>
+      <div class="menu-items" id="menu-items">
+        <div class="menu-item">
+          <div class="icon"><i class="fas fa-mug-hot"></i></div>
+          <h3>Espresso</h3>
+          <p>Kopi espresso adalah kopi yang dicampur dengan air panas dan minyak kopi.</p>
+        </div>
+        <div class="menu-item">
+          <div class="icon"><i class="fas fa-socks"></i></div>
+          <h3>Cappuccino</h3>
+          <p>Kopi cappuccino adalah kopi yang dihiasi dengan susu uap dan busa lembut dalam harmoni sempurna.</p>
+        </div>
+        <div class="menu-item">
+          <div class="icon"><i class="fas fa-cloud"></i></div>
+          <h3>Latte Art</h3>
+          <p>Kopi latte adalah kopi yang dicampur dengan air panas, minyak kopi, dan es batu.</p>
+        </div>
+        <div class="menu-item">
+          <div class="icon"><i class="fas fa-heart"></i></div>
+          <h3>Mocha Velvet</h3>
+          <p>Kopi mocha adalah kopi yang dicampur dengan cokelat belgia, espresso, dan susu yang hangat.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="section" style="background: #fdf9f3;">
+    <div class="container">
+      <div class="about-content">
+        <div class="about-text">
+          <h2>Warisan Rasa, Dibangun dengan Hati</h2>
+          <p>Brew & Co. adalah tempat yang menyajikan kopi dengan rasa yang autentik dan berkualitas tinggi. Kami berkomitmen untuk memberikan pengalaman kopi terbaik kepada setiap pelanggan kami.</p>
+          <p>Setiap sebuah seduhan hangat memiliki cita rasa yang beragam</p>
+        </div>
+        <div class="about-image">
+          <img src="https://i.pinimg.com/1200x/06/22/30/062230cf73cacde86a03c2ac3be4ccc4.jpg" alt="Barista sedang menyeduh kopi">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section">
+    <div class="container text-center">
+      <h2 class="section-title">Kunjungi Kami</h2>
+      <p class="contact-desc">Kami buka setiap hari, dari jam 10.00 - 23.59, Nikmati sensasi dan pengalaman kopi yang memuaskan dengan live musik pada malam minggu.</p>
+      <div class="contact-info">
+        <div class="contact-card">
+          <i class="fas fa-map-marker-alt"></i>
+          <h3>Alamat</h3>
+          <p>Jl. A.M Kamarudin No. 117, Kota Ternate</p>
+        </div>
+        <div class="contact-card">
+          <i class="fas fa-phone"></i>
+          <h3>Telepon</h3>
+          <p>+62 821 8980 9049</p>
+          <P>(Owner)</P>
+        </div>
+        <div class="contact-card">
+          <i class="fas fa-clock"></i>
+          <h3>Jam Operasional</h3>
+          <p>Senin - Minggu : 10.00 – 23.59</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Brew & Co. MUHAMMAD ILHAM MADUJUD<i class="fas fa-heart"></i> in Indonesia</p>
+  </footer>
+
+  <!-- JavaScript untuk animasi scroll -->
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+          }
+        });
+      }, { threshold: 0.1 });
+
+      document.querySelectorAll('.menu-item').forEach(card => {
+        observer.observe(card);
+      });
+    });
+  </script>
+
+</body>
+</html>
